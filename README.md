@@ -23,10 +23,6 @@ I aim to contribute through useful pull requests, careful code reviews, reproduc
 ## GitHub activity
 
 <p align="center">
-  <img src="./github-activity-radar.svg" alt="GitHub activity radar snapshot for 2025-11-30 through 2026-12-05" />
-</p>
-
-<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-rainbow.svg">
     <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green-animate.svg">
