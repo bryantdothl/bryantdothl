@@ -13,7 +13,7 @@ I build software, developer tools, and AI-powered workflows. Most of my work sit
 ## Tech
 
 <p align="center">
-  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=ts,js,py,rust,solidity,html,css,bash,nodejs,deno,wasm,tauri,redis,docker,linux,git,github,githubactions,cloudflare,vercel&perline=5" alt="Technology stack" /></a>
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=ts,js,py,rust,solidity,html,css,bash,nodejs,deno,wasm,tauri,redis,docker,linux,git,github,githubactions,cloudflare,vercel&perline=10&size=48" alt="Technology stack" /></a>
 </p>
 
 ## Open-source approach
