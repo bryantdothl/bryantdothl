@@ -1,18 +1,19 @@
 # Bryant The Dev
 
-I build software, developer tools, and AI-powered workflows. Most of my work sits around automation, trading infrastructure, developer experience, and creative tooling.
+I build software, developer tools, and AI-powered workflows. Most of my work sits around automation, trading infrastructure, and creative tooling.
 
 ## Focus areas
 
 - **AI & automation:** agent workflows, orchestration, research tooling, and practical AI integrations
 - **Trading infrastructure:** market data, execution tooling, analytics, and reliability-focused systems
+- **Blockchain & on-chain data:** Solana RPC integrations, wallet analytics, EVM data, and token-launch research
 - **Developer tools:** TypeScript, JavaScript, Python, Rust, APIs, and workflow automation
 - **Creative technology:** video tooling, media pipelines, and 3D experiments
 
 ## Tech
 
 <p align="center">
-  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=ts,js,py,rust,solidity,bash,nodejs,redis,docker,linux,git,github,githubactions,cloudflare,vercel&perline=5" alt="Technology stack" /></a>
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=ts,js,py,rust,solidity,html,css,bash,nodejs,deno,wasm,tauri,redis,docker,linux,git,github,githubactions,cloudflare,vercel&perline=5" alt="Technology stack" /></a>
 </p>
 
 ## Open-source approach
