@@ -19,10 +19,20 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
+      - name: Validate contribution token
+        env:
+          PROFILE_GITHUB_TOKEN: ${{ secrets.PROFILE_GITHUB_TOKEN }}
+        run: |
+          if [ -z "$PROFILE_GITHUB_TOKEN" ]; then
+            echo "::error::Missing PROFILE_GITHUB_TOKEN. Add a classic GitHub PAT with read:user scope in repository Actions secrets."
+            exit 1
+          fi
+
       - name: Generate Galaga SVGs
         uses: abozanona/pacman-contribution-graph@main
         with:
           github_user_name: ${{ github.repository_owner }}
+          github_token: ${{ secrets.PROFILE_GITHUB_TOKEN }}
           games: "galaga"
           hide_month_labels: "false"
 
