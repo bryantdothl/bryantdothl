@@ -9,18 +9,6 @@ I build software, developer tools, and AI-powered workflows. Most of my work sit
 - **Developer tools:** TypeScript, JavaScript, Python, Rust, APIs, and workflow automation
 - **Creative technology:** video tooling, media pipelines, and 3D experiments
 
-## Selected projects
-
-| Project | What it is |
-|---|---|
-| [MarketOS](https://github.com/bryantdothl/OS) | Private market-monitoring and trading infrastructure |
-| [Jane Street Research Vault](https://github.com/bryantdothl/Jane-Street-Research-Vault) | Private research collection and structured knowledge base |
-| [VYRAL-related tooling](https://github.com/bryantdothl) | Experiments in creator workflows, automation, and media tooling |
-| [CapyShield](https://github.com/bryantdothl/capyshield) | A fork kept for security-tool evaluation and potential upstream contributions |
-| [Bitcoin BIPs](https://github.com/bryantdothl/bips) | A fork used to follow and study Bitcoin improvement proposals |
-
-> Private repositories are described at a high level only. This profile does not expose credentials, deployment details, or private implementation data.
-
 ## Tech
 
 <p align="center">
