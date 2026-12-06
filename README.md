@@ -24,6 +24,14 @@ I aim to contribute through useful pull requests, careful code reviews, reproduc
 
 <p align="center">
   <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-rainbow.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green-animate.svg">
+    <img alt="3D contribution activity" src="./profile-3d-contrib/profile-night-rainbow.svg" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bryantdothl/bryantdothl/output/galaga-contribution-graph-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bryantdothl/bryantdothl/output/galaga-contribution-graph.svg">
     <img alt="Contribution graph" src="https://raw.githubusercontent.com/bryantdothl/bryantdothl/output/galaga-contribution-graph.svg" />
