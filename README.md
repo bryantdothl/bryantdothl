@@ -16,6 +16,10 @@ I build software, developer tools, and AI-powered workflows. Most of my work sit
   <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=ts,js,py,rust,solidity,html,css,bash,nodejs,deno,wasm,tauri,redis,docker,linux,git,github,githubactions,cloudflare,vercel&perline=10&size=48" alt="Technology stack" /></a>
 </p>
 
+## Research
+
+- [X Algorithm Intelligence Lab](./research/x-algorithm-intelligence-lab/README.md) — evidence-led research on X recommendations, ranking, visibility, and creator strategy. GitHub is the canonical source of truth for this project.
+
 ## Open-source approach
 
 I aim to contribute through useful pull requests, careful code reviews, reproducible bug reports, tests, and documentation. Forks are working copies for learning and contribution; they are not presented as original projects.
