@@ -22,6 +22,9 @@ I aim to contribute through useful pull requests, careful code reviews, reproduc
 
 ## GitHub activity
 
+<!-- BEGIN ACTIVITY-GRAPH -->
+<!-- END ACTIVITY-GRAPH -->
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-rainbow.svg">
