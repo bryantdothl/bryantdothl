@@ -1,4 +1,4 @@
-# Bryant The Dev
+# Bryant 
 
 I build software, developer tools, and AI-powered workflows. Most of my work sits around automation, trading infrastructure, developer experience, and creative tooling.
 
