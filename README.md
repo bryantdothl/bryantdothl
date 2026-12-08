@@ -4,9 +4,6 @@ Full-stack dev, mostly TypeScript and Solidity. These days I'm shipping crypto p
 
 ## What I'm working on
 
-**[Flutch](https://flutch.fun)** · multichain token launchpad  
-Launch a token, swap, bridge, stake and lock LP from one app. Custom contracts with a bonding curve, liquidity goes into Uniswap v2/v3 pools, no transfer tax. Most of it is still research and active build on my side. Repo is private.
-
 **[MarketOS](https://marketos.live)** · real-time market data  
 Perps, prediction markets and IDX stocks in one dashboard. It scores setups around the clock and only pushes the strong ones to Telegram, with a hard cap so it never floods the channel. Repo is private.
 
@@ -15,15 +12,6 @@ Every simulated fill is priced against the pool reserves at that exact block, so
 
 **[PHASESHIFT](https://github.com/bryantdothl/phaseshift)** · market forensics agent  
 Reads Solana long-tail pools from CoinGecko on-chain data and explains what happened to them. Next.js, MCP, Solana Actions and Blinks.
-
-## Smaller builds
-
-- **PolyCop tooling** for Polymarket BTC Up/Down 5 and 15 minute markets: layered entries and copy-trading configs
-- **Empytion Labs**, an LP bot across Meteora DLMM and Uniswap v3
-- **PerpsAgent**, a maker-only grid bot for Bybit perps you drive from Telegram (Turing Test hackathon, Mantle)
-- **TheBingoFi**, skill-based bingo on GIWA Sepolia
-
-Outside of code I run **KaryaAI**, a small AI agency.
 
 ## Stack
 
@@ -57,4 +45,4 @@ Currently learning Rust.
 
 ## Find me
 
-X [@bryantheden](https://x.com/bryantheden) · Flutch [@Flutchdotfun](https://x.com/Flutchdotfun) · MarketOS [@marketospro](https://x.com/marketospro)
+X [@bryantheden](https://x.com/bryantheden) · MarketOS [@marketospro](https://x.com/marketospro)
