@@ -1,30 +1,37 @@
-# Bryant 
+# Bryant
 
-I build software, developer tools, and AI-powered workflows. Most of my work sits around automation, trading infrastructure, developer experience, and creative tooling.
+Full-stack dev, mostly TypeScript and Solidity. These days I'm shipping crypto products and the tooling around them, and I post about the market on X.
 
-## Focus areas
+## What I'm working on
 
-- **AI & automation:** agent workflows, orchestration, research tooling, and practical AI integrations
-- **Trading infrastructure:** market data, execution tooling, analytics, and reliability-focused systems
-- **Blockchain & on-chain data:** Solana RPC integrations, wallet analytics, EVM data, and token-launch research
-- **Developer tools:** TypeScript, JavaScript, Python, Rust, APIs, and workflow automation
-- **Creative technology:** video tooling, media pipelines, and 3D experiments
+**[Flutch](https://flutch.fun)** · multichain token launchpad  
+Launch a token, swap, bridge, stake and lock LP from one app. Custom contracts with a bonding curve, liquidity goes into Uniswap v2/v3 pools, no transfer tax. Running on Robinhood Chain, Solana, Hyperliquid, Elysium, BNB Chain, GIWA and Arc.
 
-## Tech
+**[MarketOS](https://marketos.live)** · real-time market data  
+Perps, prediction markets and IDX stocks in one dashboard. It scores setups around the clock and only pushes the strong ones to Telegram, with a hard cap so it never floods the channel. Repo is private.
+
+**[VECTOR](https://github.com/bryantdothl/vector)** · backtests for Solana long-tail pools  
+Every simulated fill is priced against the pool reserves at that exact block, so thin-liquidity slippage shows up the way it actually would. Built for the CoinGecko × Superteam Long Tail hackathon.
+
+**[PHASESHIFT](https://github.com/bryantdothl/phaseshift)** · market forensics agent  
+Reads Solana long-tail pools from CoinGecko on-chain data and explains what happened to them. Next.js, MCP, Solana Actions and Blinks.
+
+## Smaller builds
+
+- **PolyCop tooling** for Polymarket BTC Up/Down 5 and 15 minute markets: layered entries and copy-trading configs
+- **Empytion Labs**, an LP bot across Meteora DLMM and Uniswap v3
+- **PerpsAgent**, a maker-only grid bot for Bybit perps you drive from Telegram (Turing Test hackathon, Mantle)
+- **TheBingoFi**, skill-based bingo on GIWA Sepolia
+
+Outside of code I run **KaryaAI**, a small AI agency.
+
+## Stack
 
 <p align="center">
-  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=ts,js,py,rust,solidity,html,css,bash,nodejs,deno,wasm,tauri,redis,docker,linux,git,github,githubactions,cloudflare,vercel&perline=10&size=48" alt="Technology stack" /></a>
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=ts,js,nodejs,nextjs,react,tailwind,solidity,py,redis,docker,linux,git,github,githubactions,vercel,cloudflare&perline=8&size=48" alt="Stack" /></a>
 </p>
 
-## Research
-
-- [X Algorithm Intelligence Lab](./research/x-algorithm-intelligence-lab/README.md) — evidence-led research on X recommendations, ranking, visibility, and creator strategy. GitHub is the canonical source of truth for this project.
-
-## Open-source approach
-
-I aim to contribute through useful pull requests, careful code reviews, reproducible bug reports, tests, and documentation. Forks are working copies for learning and contribution; they are not presented as original projects.
-
-## GitHub activity
+## Activity
 
 <p align="center">
   <picture>
@@ -46,6 +53,6 @@ I aim to contribute through useful pull requests, careful code reviews, reproduc
   <img src="https://komarev.com/ghpvc/?username=bryantdothl&style=flat-square&color=F5A524&label=profile+views" alt="Profile views" />
 </p>
 
----
+## Find me
 
-For project discussions or collaboration, open an issue in the relevant repository.
+X [@bryantheden](https://x.com/bryantheden) · Flutch [@Flutchdotfun](https://x.com/Flutchdotfun) · MarketOS [@marketospro](https://x.com/marketospro)
