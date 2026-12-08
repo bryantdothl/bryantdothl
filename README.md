@@ -1,6 +1,8 @@
 # Bryant
 
-Full-stack dev, mostly TypeScript and Solidity. These days I'm shipping crypto products and the tooling around them, and I post about the market on X.
+Software engineer. I build the crypto infrastructure that has to keep working at 3am: market data pipelines, signal engines, on-chain analytics and the contracts underneath.
+
+TypeScript and Solidity day to day. I ship to production, run what I ship, and fix it when it breaks.
 
 ## What I'm working on
 
