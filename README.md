@@ -3,7 +3,7 @@
 ## What I'm working on
 
 **[MarketOS](https://marketos.live)** · real-time market data  
-Perps, prediction markets and US stocks in one dashboard. It scores setups around the clock and only pushes the strong ones to Telegram, with a hard cap so it never floods the channel.
+Perps, prediction markets and US stocks in one dashboard. It scores setups all day and sends only the strongest ones to Telegram, capped per hour.
 
 **[PHASESHIFT](https://phaseshift-2wnj.onrender.com)** · market forensics agent · [code](https://github.com/bryantdothl/phaseshift)  
 When a small Solana pool suddenly moves, it works out why from CoinGecko on-chain data and gives traders and bots one answer: allow, review or block. Built for the CoinGecko × Superteam Long Tail hackathon, AI Agents track. Next.js, MCP, Solana Actions and Blinks.
@@ -14,7 +14,7 @@ When a small Solana pool suddenly moves, it works out why from CoinGecko on-chai
   <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=ts,js,nodejs,nextjs,react,tailwind,vite,vitest,pnpm,solidity,py,rust,redis,docker,linux,git,github,githubactions,vercel,cloudflare&perline=10&size=48" alt="Stack" /></a>
 </p>
 
-Also in the mix: Solana Kit and web3.js, Playwright, Zod, Lightweight Charts, Caddy, Render and ffmpeg.
+Other tools I use: Solana Kit, web3.js, Playwright, Zod, Lightweight Charts, Caddy, Render and ffmpeg.
 
 ## Activity
 
