@@ -5,7 +5,7 @@ Full-stack dev, mostly TypeScript and Solidity. These days I'm shipping crypto p
 ## What I'm working on
 
 **[Flutch](https://flutch.fun)** · multichain token launchpad  
-Launch a token, swap, bridge, stake and lock LP from one app. Custom contracts with a bonding curve, liquidity goes into Uniswap v2/v3 pools, no transfer tax. Running on Robinhood Chain, Solana, Hyperliquid, Elysium, BNB Chain, GIWA and Arc.
+Launch a token, swap, bridge, stake and lock LP from one app. Custom contracts with a bonding curve, liquidity goes into Uniswap v2/v3 pools, no transfer tax. Most of it is still research and active build on my side. Repo is private.
 
 **[MarketOS](https://marketos.live)** · real-time market data  
 Perps, prediction markets and IDX stocks in one dashboard. It scores setups around the clock and only pushes the strong ones to Telegram, with a hard cap so it never floods the channel. Repo is private.
@@ -28,8 +28,10 @@ Outside of code I run **KaryaAI**, a small AI agency.
 ## Stack
 
 <p align="center">
-  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=ts,js,nodejs,nextjs,react,tailwind,solidity,py,redis,docker,linux,git,github,githubactions,vercel,cloudflare&perline=8&size=48" alt="Stack" /></a>
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=ts,js,nodejs,nextjs,react,tailwind,solidity,py,rust,redis,docker,linux,git,github,githubactions,vercel,cloudflare&perline=9&size=48" alt="Stack" /></a>
 </p>
+
+Currently learning Rust.
 
 ## Activity
 
