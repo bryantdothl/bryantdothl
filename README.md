@@ -1,7 +1,5 @@
 # Bryant
 
-Software engineer building crypto infrastructure.
-
 ## What I'm working on
 
 **[MarketOS](https://marketos.live)** · real-time market data  
