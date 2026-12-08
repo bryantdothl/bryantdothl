@@ -20,9 +20,9 @@ Also in the mix: Solana Kit and web3.js, Playwright, Zod, Lightweight Charts, Ca
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bryantdothl/bryantdothl/main/profile-3d-contrib/profile-night-rainbow.svg?v=1796692464">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bryantdothl/bryantdothl/main/profile-3d-contrib/profile-green-animate.svg?v=1796692464">
-    <img alt="3D contribution activity" src="https://raw.githubusercontent.com/bryantdothl/bryantdothl/main/profile-3d-contrib/profile-night-rainbow.svg?v=1796692464" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bryantdothl/bryantdothl/main/profile-3d-contrib/profile-night-rainbow.svg?v=1796698131">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bryantdothl/bryantdothl/main/profile-3d-contrib/profile-green-animate.svg?v=1796698131">
+    <img alt="3D contribution activity" src="https://raw.githubusercontent.com/bryantdothl/bryantdothl/main/profile-3d-contrib/profile-night-rainbow.svg?v=1796698131" />
   </picture>
 </p>
 
