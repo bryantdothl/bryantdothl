@@ -7,8 +7,8 @@ Software engineer building crypto infrastructure. TypeScript and Solidity.
 **[MarketOS](https://marketos.live)** · real-time market data  
 Perps, prediction markets and US stocks in one dashboard. It scores setups around the clock and only pushes the strong ones to Telegram, with a hard cap so it never floods the channel.
 
-**[PHASESHIFT](https://github.com/bryantdothl/phaseshift)** · market forensics agent  
-Reads Solana long-tail pools from CoinGecko on-chain data and explains what happened to them. Next.js, MCP, Solana Actions and Blinks.
+**[PHASESHIFT](https://phaseshift-2wnj.onrender.com)** · market forensics agent · [code](https://github.com/bryantdothl/phaseshift)  
+When a small Solana pool suddenly moves, it works out why from CoinGecko on-chain data and gives traders and bots one answer: allow, review or block. Built for the CoinGecko × Superteam Long Tail hackathon, AI Agents track. Next.js, MCP, Solana Actions and Blinks.
 
 ## Stack
 
