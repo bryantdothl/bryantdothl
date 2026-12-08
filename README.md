@@ -5,7 +5,7 @@ Software engineer building crypto infrastructure. TypeScript and Solidity.
 ## What I'm working on
 
 **[MarketOS](https://marketos.live)** · real-time market data  
-Perps, prediction markets and IDX stocks in one dashboard. It scores setups around the clock and only pushes the strong ones to Telegram, with a hard cap so it never floods the channel. Repo is private.
+Perps, prediction markets and IDX stocks in one dashboard. It scores setups around the clock and only pushes the strong ones to Telegram, with a hard cap so it never floods the channel.
 
 **[PHASESHIFT](https://github.com/bryantdothl/phaseshift)** · market forensics agent  
 Reads Solana long-tail pools from CoinGecko on-chain data and explains what happened to them. Next.js, MCP, Solana Actions and Blinks.
