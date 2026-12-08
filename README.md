@@ -1,8 +1,6 @@
 # Bryant
 
-Software engineer. I build the crypto infrastructure that has to keep working at 3am: market data pipelines, signal engines, on-chain analytics and the contracts underneath.
-
-TypeScript and Solidity day to day. I ship to production, run what I ship, and fix it when it breaks.
+Software engineer building crypto infrastructure. TypeScript and Solidity.
 
 ## What I'm working on
 
