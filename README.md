@@ -1,6 +1,6 @@
 # Bryant
 
-Software engineer building crypto infrastructure. TypeScript and Solidity.
+Software engineer building crypto infrastructure.
 
 ## What I'm working on
 
