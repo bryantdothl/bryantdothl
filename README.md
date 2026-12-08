@@ -7,19 +7,16 @@ Full-stack dev, mostly TypeScript and Solidity. These days I'm shipping crypto p
 **[MarketOS](https://marketos.live)** · real-time market data  
 Perps, prediction markets and IDX stocks in one dashboard. It scores setups around the clock and only pushes the strong ones to Telegram, with a hard cap so it never floods the channel. Repo is private.
 
-**[VECTOR](https://github.com/bryantdothl/vector)** · backtests for Solana long-tail pools  
-Every simulated fill is priced against the pool reserves at that exact block, so thin-liquidity slippage shows up the way it actually would. Built for the CoinGecko × Superteam Long Tail hackathon.
-
 **[PHASESHIFT](https://github.com/bryantdothl/phaseshift)** · market forensics agent  
 Reads Solana long-tail pools from CoinGecko on-chain data and explains what happened to them. Next.js, MCP, Solana Actions and Blinks.
 
 ## Stack
 
 <p align="center">
-  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=ts,js,nodejs,nextjs,react,tailwind,solidity,py,rust,redis,docker,linux,git,github,githubactions,vercel,cloudflare&perline=9&size=48" alt="Stack" /></a>
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=ts,js,nodejs,nextjs,react,tailwind,vite,vitest,pnpm,solidity,py,rust,redis,docker,linux,git,github,githubactions,vercel,cloudflare&perline=10&size=48" alt="Stack" /></a>
 </p>
 
-Currently learning Rust.
+Also in the mix: Solana Kit and web3.js, Playwright, Zod, Lightweight Charts, Caddy, Render and ffmpeg.
 
 ## Activity
 
